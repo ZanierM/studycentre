@@ -1,19 +1,33 @@
 {
-  "updatedAt": "2026-12-04T14:40:37+00:00",
+  "updatedAt": "2026-12-04T19:07:34+00:00",
   "items": [
     {
-      "title": "Man charged with 110 online child abuse offences",
-      "summary": "Police say the charges were brought after a four-year international investigation into child abuse.",
-      "link": "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss",
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4d4/live/bb05d7a0-efd9-11f1-a14b-41252eb5a417.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg"
     },
     {
-      "title": "Five die after gunpowder spontaneously ignites at Russian nuclear arms centre",
-      "summary": "Five people have been killed after gunpowder \"spontaneously detonated\" and triggered a fire at Russia's main nuclear arms research centre.",
-      "link": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+      "title": "Trump's former adviser-turned-critic John Bolton jailed",
+      "summary": "Former US national security adviser John Bolton has been jailed for six months after admitting to illegally retaining classified information in order to write his memoir.",
+      "link": "https://news.sky.com/story/trumps-former-national-security-adviser-john-bolton-jailed-for-illegally-holding-classified-information-13619940",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-john-bolton-a-mishandling_7424215.jpg?20261204172222"
+    },
+    {
+      "title": "Man, 28, denies killing politician Ann Widdecombe",
+      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
+      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac8/live/962b3190-f002-11f1-8e99-17a57ee02872.jpg"
+    },
+    {
+      "title": "Man pleads not guilty to murdering Ann Widdecombe and preparing terrorist acts against Nigel Farage",
+      "summary": "A man has pleaded not guilty to murdering former MP Ann Widdecombe and preparing terrorist acts against public figures including Reform UK leader Nigel Farage.",
+      "link": "https://news.sky.com/story/man-pleads-not-guilty-to-murdering-ann-widdecombe-and-preparing-terrorist-acts-against-nigel-farage-13619888",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/07/1920x1080/skynews-ann-widdecombe-suspect_7303721.jpg?20261002194315"
     },
     {
       "title": "Parcel-theft victims tackle the crimes police can't stop",
@@ -23,25 +37,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2484/live/e56c56a0-efce-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Man charged with more than 100 child sexual abuse offences",
-      "summary": "A man has been charged with 110 offences related to child sexual abuse and exploitation across the UK and internationally.",
-      "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
+      "title": "Child migrant dies after incident on small boat in English Channel",
+      "summary": "A child migrant has died after an incident involving a small boat in the English Channel.",
+      "link": "https://news.sky.com/story/child-migrant-dies-after-incident-on-small-boat-in-english-channel-13620003",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/24/07/1920x1080/skynews-police-crime-police-officer_6628464.jpg?20261204113954"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis",
-      "summary": "HSBC Holdings, the FTSE 100 banking giant, has ordered its entire technology workforce to focus on bolstering its defences against cyberattacks amid warnings about the risks posed by…",
-      "link": "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-money-hsbc_7415090.jpg?20261124094154"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-migrants-dover_7424437.jpg?20261204180026"
     }
   ]
 }
