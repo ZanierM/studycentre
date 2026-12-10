@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:49:53+00:00",
+  "updatedAt": "2026-12-10T00:55:21+00:00",
   "items": [
     {
       "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
@@ -9,6 +9,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg"
     },
     {
+      "title": "Paedophile ex-DUP leader Jeffrey Donaldson attacked in prison, lawyer says",
+      "summary": "The former DUP leader and convicted paedophile Jeffrey Donaldson has been assaulted in prison, according to his lawyer.",
+      "link": "https://news.sky.com/story/paedophile-ex-dup-leader-jeffrey-donaldson-attacked-in-prison-lawyer-says-13622013",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/10/1920x1080/skynews-jeffrey-donaldson-dup_7377456.jpg?20261015113626"
+    },
+    {
+      "title": "Andrew Tate charged in UK with sexual activity with a child",
+      "summary": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/c6713ac0-f426-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
       "title": "Andrew Tate charged with four counts of sexual activity with a child",
       "summary": "Andrew Tate has been charged with four counts of sexual activity with a child, prosecutors said.",
       "link": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
@@ -16,32 +30,18 @@
       "image": "https://e3.365dm.com/25/09/1920x1080/skynews-andrew-tate-tate_7027330.jpg?20250921114351"
     },
     {
-      "title": "Andrew Tate charged in UK with sexual activity with a child",
-      "summary": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+      "title": "Named midwife for every woman in England maternity overhaul",
+      "summary": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e0/live/cdf57d60-f3f9-11f1-a11e-7d1d67700488.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b49f/live/1a582710-f428-11f1-98bd-7b8833281694.jpg"
     },
     {
-      "title": "Princess Diana's 'revenge' dress auctioned for world record price",
-      "summary": "Princess Diana’s famous black evening dress, widely known as the \"revenge dress\", has sold at auction for $7.1m (£5.5m).",
-      "link": "https://news.sky.com/story/princess-dianas-revenge-dress-sells-for-58m-13621874",
+      "title": "Zelenskyy is 'ungrateful', says Rubio",
+      "summary": "US secretary of state Marco Rubio has condemned Volodymyr Zelenskyy's suggestion that America doesn't want Ukraine to win the war as \"ungrateful\".",
+      "link": "https://news.sky.com/story/rubio-brands-zelenskyy-ungrateful-for-doubting-us-support-13622075",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/09/1920x1080/skynews-diana-dress-revenge_7346770.jpg?20260910073600"
-    },
-    {
-      "title": "Boy, 4, found dead in pond named by police",
-      "summary": "A man and a woman arrested on suspicion of neglect are to be held for longer by police.",
-      "link": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006c/live/2c61d300-f3fd-11f1-a443-271e54337b63.jpg"
-    },
-    {
-      "title": "'Client data obtained' in cyber attack on investment firm",
-      "summary": "Investment firm Hargreaves Lansdown (HL) has confirmed that \"personal information\" has been stolen in a cyber attack.",
-      "link": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-marco-rubio_7429200.jpg?20261209211422"
     }
   ]
 }
