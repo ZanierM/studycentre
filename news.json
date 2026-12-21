@@ -1,26 +1,40 @@
 {
-  "updatedAt": "2026-12-21T12:51:47+00:00",
+  "updatedAt": "2026-12-21T19:49:54+00:00",
   "items": [
     {
-      "title": "Man who ran towards my car seemed like 'hostile threat', Andrew tells court",
+      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+      "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8595/live/b150f280-fd71-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+      "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204"
+    },
+    {
+      "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+      "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+      "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aa5/live/bda81b20-fd5e-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Three arrested after car hits pedestrians, killing one",
+      "summary": "Two men and a woman have been arrested on suspicion of causing death by dangerous driving after a car struck three people, killing one.",
+      "link": "https://news.sky.com/story/three-arrested-after-car-hits-pedestrians-killing-one-13626510",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-quinton-birmingham_7439352.png?20261221145208"
+    },
+    {
+      "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
       "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
       "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4709/live/099eecc0-8b54-11f1-8322-5bf52455cf04.jpg"
-    },
-    {
-      "title": "Singer Frankie Valli dies",
-      "summary": "Singer Frankie Valli, famous for a string of classic hits including Can't Take My Eyes Off You, December, 1963 (Oh What A Night) and Grease, has died.",
-      "link": "https://news.sky.com/story/singer-frankie-valli-dies-13626356",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-frankie-valli-in-2009_7439021.jpg?20261221044555"
-    },
-    {
-      "title": "Briefings against King over Lords plan are unacceptable, Rayner says",
-      "summary": "The housing secretary says an investigation is under way to find the person responsible.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e58/live/ecbdd380-fd15-11f1-adc9-23e6e114da34.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f276/live/3043f730-fd69-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Man charged with immigration offences as police search for missing children",
@@ -28,20 +42,6 @@
       "link": "https://news.sky.com/story/man-charged-with-immigration-offences-as-police-search-for-missing-children-13624534",
       "source": "Sky News",
       "image": "https://e3.365dm.com/26/12/1920x1080/skynews-hendon-magistrates_7439253.jpg?20261221124220"
-    },
-    {
-      "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-      "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming…",
-      "link": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg"
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-      "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
-      "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/07/1920x1080/openai-cyber-attack-hugging-face_7304538.jpg?20260722203423"
     }
   ]
 }
