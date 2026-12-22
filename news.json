@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-22T12:34:36+00:00",
+  "updatedAt": "2026-12-22T17:34:33+00:00",
   "items": [
-    {
-      "title": "Sixth man jailed for sexual abuse of Joanne Young",
-      "summary": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
-      "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e045/live/499ea0e0-fdfa-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Government borrowing costs rocket by 161% as household incomes flatline",
-      "summary": "State borrowing costs more than doubled in November, compared to the same time last year, new official figures show.",
-      "link": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/25/09/1920x1080/skynews-money-pounds_7028980.jpg?20250923031653"
-    },
     {
       "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
       "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
@@ -23,11 +9,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png"
     },
     {
-      "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-      "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
-      "link": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+      "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+      "summary": "A man has been found guilty of threatening behaviour towards Andrew Mountbatten-Windsor on the King's Sandringham Estate.",
+      "link": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-alex-jenkinson-andrew_7439962.jpg?20261222150252"
+    },
+    {
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+      "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93cc/live/eb80ff50-fe29-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "NHS proposes crackdown on patient records 'snooping' in new contract",
+      "summary": "The NHS is proposing changes to its contracts from next year in a bid to prevent unlawful access to patient records.",
+      "link": "https://news.sky.com/story/nhs-proposes-crackdown-on-patient-records-snooping-in-new-contract-13626832",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-nhs-patientdata_7408849.jpg?20261117152431"
     },
     {
       "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
@@ -37,11 +37,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-      "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
-      "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+      "title": "Government borrowing costs rocket by 161% as household incomes flatline",
+      "summary": "State borrowing costs more than doubled in November, compared to the same time last year, despite a drop in actual borrowing, new official figures show.",
+      "link": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
+      "image": "https://e3.365dm.com/25/09/1920x1080/skynews-money-pounds_7028980.jpg?20250923031653"
     }
   ]
 }
