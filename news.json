@@ -1,12 +1,26 @@
 {
-  "updatedAt": "2026-12-22T17:34:33+00:00",
+  "updatedAt": "2026-12-23T12:10:39+00:00",
   "items": [
     {
-      "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-      "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3197/live/43895950-feb0-11f1-9254-ef00a0bb8b1e.jpg"
+    },
+    {
+      "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+      "summary": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+      "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
     },
     {
       "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
@@ -16,32 +30,18 @@
       "image": "https://e3.365dm.com/26/12/1920x1080/skynews-alex-jenkinson-andrew_7439962.jpg?20261222150252"
     },
     {
-      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+      "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93cc/live/eb80ff50-fe29-11f1-83aa-1be806eb3ef7.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg"
     },
     {
-      "title": "NHS proposes crackdown on patient records 'snooping' in new contract",
-      "summary": "The NHS is proposing changes to its contracts from next year in a bid to prevent unlawful access to patient records.",
-      "link": "https://news.sky.com/story/nhs-proposes-crackdown-on-patient-records-snooping-in-new-contract-13626832",
+      "title": "Is defence Andy Burnham's weak spot? Kemi Badenoch seems to think so",
+      "summary": "Kemi Badenoch has made defence a key theme in her attacks against Andy Burnham.",
+      "link": "https://news.sky.com/story/is-defence-andy-burnhams-weak-spot-kemi-badenoch-seems-to-think-so-13626937",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-nhs-patientdata_7408849.jpg?20261117152431"
-    },
-    {
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Government borrowing costs rocket by 161% as household incomes flatline",
-      "summary": "State borrowing costs more than doubled in November, compared to the same time last year, despite a drop in actual borrowing, new official figures show.",
-      "link": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/25/09/1920x1080/skynews-money-pounds_7028980.jpg?20250923031653"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-estonia-tank_7440190.jpg?20261223014036"
     }
   ]
 }
