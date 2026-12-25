@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T12:04:33+00:00",
+  "updatedAt": "2026-12-25T17:14:38+00:00",
   "items": [
+    {
+      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Man stabbed to death on Christmas Eve",
+      "summary": "A murder investigation has been launched after a man was stabbed to death on Christmas Eve.",
+      "link": "https://news.sky.com/story/murder-investigation-launched-after-two-men-attacked-on-christmas-eve-in-birmingham-13627381",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-birmingham-greswolde-road_7441328.jpg?20261225125710"
+    },
     {
       "title": "Camilla misses traditional service at Sandringham due to flu",
       "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
@@ -9,39 +23,25 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg"
     },
     {
+      "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
+      "summary": "An object shot down by Finnish fighter jets was \"highly likely\" a Russian cruise missile carrying explosives, the country's president has said.",
+      "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735"
+    },
+    {
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+      "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
       "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
       "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
       "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249"
-    },
-    {
-      "title": "Ignore talk of a divided country, Archbishop of Canterbury says",
-      "summary": "Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40c0/live/35f14e50-005a-11f2-a018-bd4753dcd909.png"
-    },
-    {
-      "title": "Sir Ranulph Fiennes's stepson says visiting him for first time in two years is 'best Christmas present'",
-      "summary": "Sir Ranulph Fiennes received a Christmas visit from his stepson for the first time in more than two years after a judge suspended the adventurer's wife's lasting power of attorney.",
-      "link": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/09/1920x1080/skynews-ranulph-fiennes-explorer_7364602.jpg?20260930034701"
-    },
-    {
-      "title": "Man, 18, dies after being hit by police car",
-      "summary": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
-      "link": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e2/live/46bd5a80-ffc9-11f1-917d-9db92e78d1e1.jpg"
-    },
-    {
-      "title": "Festive swims cancelled as swimmers urged to 'consider conditions'",
-      "summary": "Lifesavers have urged swimmers to \"consider the weather conditions\" before taking a festive dip, as forecasters have warned blustery winds could make seas dangerous.",
-      "link": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-swim-boxing-day-christmas_7441128.jpg?20261225013825"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7441342.jpg?20261225142548"
     }
   ]
 }
