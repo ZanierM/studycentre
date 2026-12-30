@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-30T12:43:45+00:00",
+  "updatedAt": "2026-12-30T17:41:26+00:00",
   "items": [
+    {
+      "title": "Family sentenced for keeping 84 dogs in squalor",
+      "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98db/live/26a15d20-0454-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Snapchat owners to pay up to $500m over claims platform harmed teens",
+      "summary": "The owners of Snapchat have settled a lawsuit brought by US states ‌over claims the social media platform was designed to make young users addicted.",
+      "link": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/25/11/1920x1080/skynews-snapchat-facebook_7087173.jpg?20251120225135"
+    },
+    {
+      "title": "Man charged with murder of his mother in south-east London",
+      "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+      "summary": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+      "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+      "source": "Sky News",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141"
+    },
     {
       "title": "New UK-funded French task force to target small boat crossings from remote spots",
       "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
@@ -9,39 +37,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg"
     },
     {
-      "title": "Code stolen from advanced AI model as Google hacked",
-      "summary": "A hacker stole copies of code from two of Google's most advanced AI models over Christmas, with the FBI now investigating the theft.",
-      "link": "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561",
+      "title": "Premier League to hold clubs summit amid fresh hope of EFL deal",
+      "summary": "The Premier League has told top-flight clubs to prepare for a summit within weeks amid growing hope that it is nearing agreement with the English Football League (EFL) on a landmark…",
+      "link": "https://news.sky.com/story/premier-league-to-hold-clubs-summit-amid-fresh-hope-of-efl-deal-13628642",
       "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ai-gemini-google_7444169.jpg?20261230012052"
-    },
-    {
-      "title": "Man charged with murder of woman in Dulwich",
-      "summary": "Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Family sentenced for neglecting 84 dogs kept in 'filthy and squalid' home",
-      "summary": "A family has been sentenced for neglecting 84 dogs and two cats who were found living in \"filthy and squalid\" conditions at a house in South Yorkshire.",
-      "link": "https://news.sky.com/story/family-sentenced-for-neglecting-84-dogs-kept-in-filthy-and-squalid-south-yorkshire-home-13628599",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/10/1920x1080/skynews-dogs-neglect-doncaster_7365519.png?20261230094721"
-    },
-    {
-      "title": "'Giant of Northern Soul' Russ Winstanley dies",
-      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg"
-    },
-    {
-      "title": "Man charged with murder of tennis club chair",
-      "summary": "A man has been charged with the murder of the chair of a southeast London tennis club.",
-      "link": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594",
-      "source": "Sky News",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-melanie-carew-murder-victim_7444295.png?20261230111049"
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-everton-premier-league_7444428.jpg?20261230142124"
     }
   ]
 }
